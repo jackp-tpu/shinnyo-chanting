@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><base href="../">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>開経偈 V1.3</title>
+<style>
+body{margin:0;background:#f5f3e7;color:#222;font-family:system-ui;height:100vh;height:100dvh;display:flex;flex-direction:column}
+header{padding:8px;background:white;flex:none}
+button{padding:8px;margin:2px;font-size:16px}
+audio{width:100%;display:block}
+#scroll{flex:1;min-height:0;overflow:auto;direction:rtl}
+#sheet{position:relative;direction:ltr;width:calc(349px * var(--z));height:calc(782px * var(--z));margin-inline:auto;--z:1}
+.at{position:absolute;left:calc(var(--x) * var(--z) * 1px);top:calc(var(--y) * var(--z) * 1px)}
+.column{top:0;width:calc(47px * var(--z));height:100%;transform:translateX(calc(-15px * var(--z)))}
+.column .main,.column .phon,.column .bell{margin-left:calc(15px * var(--z))}
+.main,.phon,.num,.bell{transform:translate(-50%,-50%)}
+.main{font-family:"Hiragino Mincho ProN","Noto Serif CJK JP","Yu Mincho",serif;font-size:calc(25px * var(--z));line-height:1.1;text-align:center;width:calc(24px * var(--z));white-space:nowrap}
+.main.punct{writing-mode:vertical-rl;font-size:calc(24px * var(--z));width:auto}
+.phon{display:flex;flex-direction:column;align-items:center;justify-content:center;direction:ltr;font-size:calc(9.9px * var(--z));line-height:1;white-space:nowrap}
+.phon.long{font-size:calc(8.8px * var(--z))}
+.title .main{width:calc(34px * var(--z));font-size:calc(31px * var(--z));font-weight:bold}
+.title .phon{font-size:calc(11px * var(--z))}
+.num{width:calc(35px * var(--z));height:calc(35px * var(--z));line-height:calc(35px * var(--z));font-size:calc(20px * var(--z));text-align:center;background:#ddd}
+.intro{direction:ltr;writing-mode:vertical-rl;text-orientation:upright;white-space:nowrap;border-left:1px solid;padding-left:calc(24px * var(--z));height:calc(719px * var(--z));font-size:calc(17px * var(--z));line-height:1;letter-spacing:calc(4.2px * var(--z))}
+.bell{width:calc(34px * var(--z))}
+.active{background:#FFE58A}
+#photo{max-width:100%;display:block;margin-inline:auto}
+[hidden],.full #label{display:none!important}
+
+.chapter-tools{padding:4px 8px}
+.chapter-tools button{margin:0;padding:4px 8px;font-size:14px}
+.chapter-tools > :not(.photo-toggle){display:none}
+html.reader-focus .chapter-tools{display:none}
+</style>
+</head>
+<body>
+
+<header class="chapter-tools">
+  <div id="label">第六篇 開経偈 V1.3</div>
+  <button onclick="zoom(-.1)">－</button><button onclick="zoom(.1)">＋</button>
+  <button id="pct" onclick="z=1;zoom(0)">100%</button>
+  <button onclick="document.body.classList.toggle('full')">全螢幕</button>
+  <button class="photo-toggle" onclick="togglePhoto()">原圖</button>
+  <audio id="a" controls preload="metadata" src=""></audio>
+</header>
+
+<div id="scroll">
+<div id="sheet">
+<section class="title" aria-label="第六篇 開経偈">
+<div class="num at" style="--x:309.92;--y:23.40">6</div>
+<span class="at main" lang="ja" data-seg="-1" style="--x:309.92;--y:63.96" >開</span>
+<span class="at phon" style="--x:333.84;--y:58.76" aria-label="ㄎㄞ"><span>ㄎ</span><span>ㄞ</span></span>
+<span class="at main" lang="ja" data-seg="-1" style="--x:309.92;--y:101.40" >経</span>
+<span class="at phon" style="--x:333.84;--y:96.72" aria-label="ㄎㄧㄡ"><span>ㄎ</span><span>ㄧ</span><span>ㄡ</span></span>
+<span class="at main" lang="ja" data-seg="-1" style="--x:309.92;--y:139.88" >偈</span>
+<span class="at phon" style="--x:333.84;--y:135.72" aria-label="ㄍㄝ"><span>ㄍ</span><span>ㄝ</span></span>
+</section>
+<div class="intro at" style="--x:221;--y:62">讚揚偉大難逢的佛法，表明受持悟道的決心。</div>
+<section class="column at" style="--x:177.84;--y:-13.00">
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:73.84">無</span>
+<span class="at phon" style="--x:17.16;--y:72.80" aria-label="ㄇㄨ"><span>ㄇ</span><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:110.76">上</span>
+<span class="at phon" style="--x:17.16;--y:109.20" aria-label="ㄐㄧㄡ"><span>ㄐ</span><span>ㄧ</span><span>ㄡ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:148.20">甚</span>
+<span class="at phon" style="--x:17.16;--y:146.64" aria-label="ㄐㄧㄣ"><span>ㄐ</span><span>ㄧ</span><span>ㄣ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:185.64">深</span>
+<span class="at phon" style="--x:17.16;--y:184.60" aria-label="ㄐㄧㄣ"><span>ㄐ</span><span>ㄧ</span><span>ㄣ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:222.56">微</span>
+<span class="at phon" style="--x:17.16;--y:221.52" aria-label="ㄇㄧ"><span>ㄇ</span><span>ㄧ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:260.00">妙</span>
+<span class="at phon" style="--x:17.16;--y:258.44" aria-label="ㄇㄧㄡ"><span>ㄇ</span><span>ㄧ</span><span>ㄡ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:297.44">の</span>
+<span class="at phon" style="--x:17.16;--y:295.88" aria-label="ㄋㄛ"><span>ㄋ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:334.36">法</span>
+<span class="at phon" style="--x:17.16;--y:332.80" aria-label="ㄏㄡ"><span>ㄏ</span><span>ㄡ</span></span>
+<span class="at main" lang="ja" data-seg="0" style="--x:0.0;--y:372.32">は</span>
+<span class="at phon" style="--x:17.16;--y:370.76" aria-label="ㄨㄚ"><span>ㄨ</span><span>ㄚ</span></span>
+<span class="at main punct" lang="ja" data-seg="-1" style="--x:8.84;--y:400.92">、</span>
+</section>
+<section class="column at" style="--x:125.32;--y:-13.00">
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:73.84">百</span>
+<span class="at phon long" style="--x:19.24;--y:71.76" aria-label="ㄏㄧㄚㄎㄨ"><span>ㄏ</span><span>ㄧ</span><span>ㄚ</span><span>ㄎ</span><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:110.76">千</span>
+<span class="at phon" style="--x:19.24;--y:109.20" aria-label="ㄙㄝㄣ"><span>ㄙ</span><span>ㄝ</span><span>ㄣ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:148.20">万</span>
+<span class="at phon" style="--x:19.24;--y:146.64" aria-label="ㄇㄢ"><span>ㄇ</span><span>ㄢ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:185.64">劫</span>
+<span class="at phon" style="--x:19.24;--y:184.60" aria-label="ㄍㄡ"><span>ㄍ</span><span>ㄡ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:222.56">に</span>
+<span class="at phon" style="--x:19.24;--y:221.52" aria-label="ㄋㄧ"><span>ㄋ</span><span>ㄧ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:260.00">も</span>
+<span class="at phon" style="--x:19.24;--y:258.96" aria-label="ㄇㄛ"><span>ㄇ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:297.44">遭</span>
+<span class="at phon" style="--x:19.24;--y:314.08" aria-label="遭い ㄞ"><span>ㄞ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:334.36">い</span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:372.32">遇</span>
+<span class="at phon" style="--x:19.24;--y:370.76" aria-label="ㄛ"><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:410.28">う</span>
+<span class="at phon" style="--x:19.24;--y:408.72" aria-label="ㄨ"><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:447.72">こ</span>
+<span class="at phon" style="--x:19.24;--y:446.16" aria-label="ㄎㄛ"><span>ㄎ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:485.16">と</span>
+<span class="at phon" style="--x:19.24;--y:483.60" aria-label="ㄊㄛ"><span>ㄊ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:524.16">難</span>
+<span class="at phon long" style="--x:19.24;--y:521.56" aria-label="ㄍㄚㄊㄚ"><span>ㄍ</span><span>ㄚ</span><span>ㄊ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="1" style="--x:0.0;--y:562.12">し</span>
+<span class="at phon" style="--x:19.24;--y:559.52" aria-label="ㄒㄧ"><span>ㄒ</span><span>ㄧ</span></span>
+<span class="at main punct" lang="ja" data-seg="-1" style="--x:8.84;--y:590.72">、</span>
+</section>
+<section class="column at" style="--x:72.80;--y:-13.00">
+<span class="at main" lang="ja" data-seg="2" style="--x:0.0;--y:73.84">我</span>
+<span class="at phon long" style="--x:18.20;--y:72.28" aria-label="ㄨㄚㄌㄝ"><span>ㄨ</span><span>ㄚ</span><span>ㄌ</span><span>ㄝ</span></span>
+<span class="at main" lang="ja" data-seg="2" style="--x:0.0;--y:110.76">今</span>
+<span class="at phon" style="--x:18.20;--y:109.20" aria-label="ㄧㄇㄚ"><span>ㄧ</span><span>ㄇ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="2" style="--x:0.0;--y:148.20">見</span>
+<span class="at phon" style="--x:18.20;--y:146.64" aria-label="ㄎㄝㄣ"><span>ㄎ</span><span>ㄝ</span><span>ㄣ</span></span>
+<span class="at main" lang="ja" data-seg="2" style="--x:0.0;--y:185.64">聞</span>
+<span class="at phon" style="--x:18.20;--y:182.52" aria-label="ㄇㄨㄥ"><span>ㄇ</span><span>ㄨ</span><span>ㄥ</span></span>
+<span class="at main" lang="ja" data-seg="2" style="--x:0.0;--y:222.56">し</span>
+<span class="at phon" style="--x:18.20;--y:218.92" aria-label="ㄒㄧ"><span>ㄒ</span><span>ㄧ</span></span>
+<span class="at main punct" lang="ja" data-seg="-1" style="--x:8.84;--y:250.12">、</span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:297.44">受</span>
+<span class="at phon" style="--x:18.20;--y:296.40" aria-label="ㄐㄧㄨ"><span>ㄐ</span><span>ㄧ</span><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:334.36">持</span>
+<span class="at phon" style="--x:18.20;--y:333.84" aria-label="ㄐㄧ"><span>ㄐ</span><span>ㄧ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:372.32">す</span>
+<span class="at phon" style="--x:18.20;--y:370.76" aria-label="ㄙ"><span>ㄙ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:410.28">る</span>
+<span class="at phon" style="--x:18.20;--y:408.20" aria-label="ㄌㄨ"><span>ㄌ</span><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:447.72">事</span>
+<span class="at phon long" style="--x:18.20;--y:445.64" aria-label="ㄎㄛㄊㄛ"><span>ㄎ</span><span>ㄛ</span><span>ㄊ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:485.16">を</span>
+<span class="at phon" style="--x:18.20;--y:483.60" aria-label="ㄛ"><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:524.16">得</span>
+<span class="at phon" style="--x:18.20;--y:522.60" aria-label="ㄝ"><span>ㄝ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:562.12">た</span>
+<span class="at phon" style="--x:18.20;--y:560.04" aria-label="ㄊㄚ"><span>ㄊ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="3" style="--x:0.0;--y:599.56">り</span>
+<span class="at phon" style="--x:18.20;--y:598.00" aria-label="ㄌㄧ"><span>ㄌ</span><span>ㄧ</span></span>
+<span class="at main punct" lang="ja" data-seg="-1" style="--x:8.84;--y:630.76">、</span>
+</section>
+<section class="column at" style="--x:20.28;--y:-13.00">
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:73.84">願</span>
+<span class="at phon long" style="--x:18.20;--y:72.28" aria-label="ㄋㄝㄍㄚ"><span>ㄋ</span><span>ㄝ</span><span>ㄍ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:110.76">わ</span>
+<span class="at phon" style="--x:18.20;--y:109.20" aria-label="ㄨㄚ"><span>ㄨ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:148.20">く</span>
+<span class="at phon" style="--x:18.20;--y:146.64" aria-label="ㄎㄨ"><span>ㄎ</span><span>ㄨ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:185.64">は</span>
+<span class="at phon" style="--x:18.20;--y:184.60" aria-label="ㄨㄚ"><span>ㄨ</span><span>ㄚ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:222.56">如</span>
+<span class="at phon" style="--x:18.20;--y:221.00" aria-label="ㄋㄧㄛ"><span>ㄋ</span><span>ㄧ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:260.00">来</span>
+<span class="at phon" style="--x:18.20;--y:257.92" aria-label="ㄌㄞ"><span>ㄌ</span><span>ㄞ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:297.44">の</span>
+<span class="at phon" style="--x:18.20;--y:296.40" aria-label="ㄋㄛ"><span>ㄋ</span><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:334.36">真</span>
+<span class="at phon" style="--x:18.20;--y:332.80" aria-label="ㄒㄧㄣ"><span>ㄒ</span><span>ㄧ</span><span>ㄣ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:372.32">実</span>
+<span class="at phon" style="--x:18.20;--y:370.24" aria-label="ㄐㄧㄗ"><span>ㄐ</span><span>ㄧ</span><span>ㄗ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:410.28">義</span>
+<span class="at phon" style="--x:18.20;--y:408.20" aria-label="ㄍㄧ"><span>ㄍ</span><span>ㄧ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:447.72">を</span>
+<span class="at phon" style="--x:18.20;--y:445.64" aria-label="ㄛ"><span>ㄛ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:485.16">解</span>
+<span class="at phon" style="--x:18.20;--y:483.60" aria-label="ㄍㄝ"><span>ㄍ</span><span>ㄝ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:524.16">し</span>
+<span class="at phon" style="--x:18.20;--y:522.08" aria-label="ㄒㄧ"><span>ㄒ</span><span>ㄧ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:580.32">奉</span>
+<span class="at phon" style="--x:18.20;--y:577.72" aria-label="ㄊㄚㄊㄝㄇㄚㄗ"><span>ㄊ</span><span>ㄚ</span><span>ㄊ</span><span>ㄝ</span><span>ㄇ</span><span>ㄚ</span><span>ㄗ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:635.44">ら</span>
+<span class="at phon" style="--x:18.20;--y:652.60" aria-label="らん ㄌㄤ"><span>ㄌ</span><span>ㄤ</span></span>
+<span class="at main" lang="ja" data-seg="4" style="--x:0.0;--y:673.40">ん</span>
+<span class="at main punct" lang="ja" data-seg="-1" style="--x:5.720000000000001;--y:704.08">。</span>
+<img alt="法器" class="bell at" style="--x:9;--y:739" src="data:image/png;base64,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">
+</section>
+</div>
+<img id="photo" alt="開経偈原始照片" hidden src="images/e51ec3b506738ddd63e3.jpg">
+</div>
+<script>
+let z = 1;
+const audio = document.querySelector('#a');
+const sheet = document.querySelector('#sheet');
+const scroll = document.querySelector('#scroll');
+const photo = document.querySelector('#photo');
+function zoom(delta) {
+  z = Math.max(.8, Math.min(1.5, z + delta));
+  sheet.style.setProperty('--z', z);
+  document.querySelector('#pct').textContent = Math.round(z * 100) + '%';
+}
+function togglePhoto() {
+  photo.hidden = !photo.hidden;
+  sheet.hidden = !photo.hidden;
+  if (!sheet.hidden) update(true);
+}
+const times = [.4, 3.9, 8.9, 10.7, 14.1];
+const segments = times.map((_, i) => [...sheet.querySelectorAll('[data-seg="' + i + '"]')]);
+let last = -2;
+function update(force = false) {
+  let index = -1;
+  if (!audio.ended) times.forEach((time, i) => { if (audio.currentTime >= time) index = i; });
+  if (index === last && !force) return;
+  last = index;
+  sheet.querySelectorAll('.active').forEach(element => element.classList.remove('active'));
+  if (index < 0) return;
+  const characters = segments[index];
+  characters.forEach(element => element.classList.add('active'));
+  if (sheet.hidden) return;
+  const column = characters[0].closest('.column').getBoundingClientRect();
+  const view = scroll.getBoundingClientRect();
+  const left = column.left < view.left ? column.left - view.left : Math.max(0, column.right - view.right);
+  const first = characters[0].getBoundingClientRect();
+  const end = characters[characters.length - 1].getBoundingClientRect();
+  let top = 0;
+  // Keep the current passage stationary. Change the view only at passage boundaries.
+  if (end.bottom - first.top <= view.height) {
+    top = first.top < view.top ? first.top - view.top : Math.max(0, end.bottom - view.bottom);
+  }
+  if (left || top) scroll.scrollBy({left, top, behavior: 'instant'});
+}
+for (const event of ['timeupdate', 'seeked', 'ended']) {
+  audio.addEventListener(event, () => update());
+}
+
+const host = parent.document.getElementById('master');
+for (const property of ['currentTime', 'ended']) {
+  Object.defineProperty(audio, property, {get: () => host[property]});
+}
+window.syncChant = event => audio.dispatchEvent(new Event(event));
+window.setReaderZoom = value => { z = value / 100; zoom(0); };
+</script>
+</body>
+</html>
